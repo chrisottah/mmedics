@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healing Demystified | The Mystic Medics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .option-row { display:flex; align-items:center; gap:12px; padding:14px 18px; border:1px solid var(--line); border-radius:var(--radius); margin-bottom:10px; cursor:pointer; transition:all .15s ease; background:var(--white); }
+  .option-row:hover { border-color: var(--gold); }
+  .option-row.selected { border-color: var(--gold); background: rgba(198,161,91,0.08); }
+  .option-row input { accent-color: var(--gold); }
+  .demo-feedback { display:none; margin-top:18px; padding:16px 20px; border-radius:var(--radius); background: rgba(92,114,101,0.1); border:1px solid rgba(92,114,101,0.3); font-size:0.9rem; color: var(--sage-deep); }
+  .demo-feedback.show { display:block; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="brand-name">The Mystic<span>Medics</span></span><span class="brand-tag">Dr Val &amp; Dr Uzo Oje</span></a>
+    <nav class="nav-main">
+      <ul>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li class="has-dropdown"><a href="#" class="nav-link">Ministers ▾</a><div class="dropdown"><a href="dr-val.html">Dr Val Oje <small>Minister · Physician · Author</small></a><a href="dr-uzo.html">Dr Uzo Oje <small>Minister · Physician · Mentor</small></a></div></li>
+        <li class="has-dropdown"><a href="#" class="nav-link">Community ▾</a><div class="dropdown"><a href="swat.html">SWAT <small>Mentorship &amp; teaching community</small></a><a href="swat-tv.html">SWAT TV <small>Livestreams &amp; recorded programmes</small></a></div></li>
+        <li class="has-dropdown open"><a href="#" class="nav-link active">Learn ▾</a><div class="dropdown"><a href="books.html">Books &amp; Publications <small>The full library</small></a><a href="healing-demystified.html">Healing Demystified <small>Book + interactive workbook</small></a><a href="school-of-healing.html">School of Healing <small>Structured training</small></a><a href="messages.html">Messages &amp; Teachings <small>Stream or download</small></a></div></li>
+        <li><a href="events.html" class="nav-link">Events</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a href="swat-tv.html" class="btn btn-ghost btn-sm">Watch SWAT TV</a>
+      <a href="swat.html" class="btn btn-primary btn-sm">Join SWAT</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Learn / Healing Demystified</div>
+    <div class="eyebrow">Book &amp; Interactive Workbook</div>
+    <h1>Healing Demystified</h1>
+    <p class="lead">By Dr Val Oje — now paired with a fully interactive digital workbook so you can work through every chapter with guided reflection and tracked progress.</p>
+  </div>
+</section>
+
+<!-- BOOK OVERVIEW -->
+<section>
+  <div class="container grid grid-2" style="gap:60px; align-items:start;">
+    <div class="hero-figure reveal" style="aspect-ratio:3/4;"><span class="placeholder-mark" style="font-size:1.6rem;">Healing<br>Demystified</span></div>
+    <div class="reveal">
+      <h2>About the Book</h2>
+      <p style="margin-top:16px;">[Placeholder — full book description. Replace with real back-cover copy: what the book covers, who it's for, and the journey it takes the reader on.]</p>
+      <h3 style="margin-top:32px;">What You'll Learn</h3>
+      <ul style="margin-top:14px; display:flex; flex-direction:column; gap:10px;">
+        <li>— [Placeholder learning outcome one]</li>
+        <li>— [Placeholder learning outcome two]</li>
+        <li>— [Placeholder learning outcome three]</li>
+      </ul>
+      <div style="display:flex; gap:14px; margin-top:32px; flex-wrap:wrap;">
+        <a href="#" class="btn btn-primary">Buy the Book</a>
+        <a href="#workbook" class="btn btn-ghost">Try the Workbook Demo ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKBOOK INTRO -->
+<section class="section-navy" id="workbook">
+  <div class="container">
+    <div class="section-head center" style="margin-left:auto; margin-right:auto;">
+      <div class="eyebrow">Interactive Digital Workbook</div>
+      <h2>Work through the book, chapter by chapter</h2>
+      <p>Planned to live at <code style="background:rgba(250,247,241,0.12); padding:2px 8px; border-radius:4px;">workbook.themysticmedics.com</code> — sharing the same login as the main site. Below is a working preview of the experience.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WORKBOOK DASHBOARD DEMO -->
+<section class="section-tight">
+  <div class="container grid grid-2" style="gap:48px; align-items:start;">
+
+    <!-- Chapter list / progress -->
+    <div class="reveal">
+      <h3 style="margin-bottom:6px;">Your Progress</h3>
+      <p style="font-size:0.85rem; margin-bottom:14px;">4 of 10 chapters complete</p>
+      <div class="progress-track"><div class="fill" style="width:40%;"></div></div>
+
+      <div style="margin-top:28px;">
+        <div class="chapter-row done"><div class="num">✓</div><div class="ch-info"><h4>Chapter 1 — [Placeholder Title]</h4><p>Completed</p></div></div>
+        <div class="chapter-row done"><div class="num">✓</div><div class="ch-info"><h4>Chapter 2 — [Placeholder Title]</h4><p>Completed</p></div></div>
+        <div class="chapter-row done"><div class="num">✓</div><div class="ch-info"><h4>Chapter 3 — [Placeholder Title]</h4><p>Completed</p></div></div>
+        <div class="chapter-row done"><div class="num">✓</div><div class="ch-info"><h4>Chapter 4 — [Placeholder Title]</h4><p>Completed</p></div></div>
+        <div class="chapter-row" style="border-color:var(--gold);"><div class="num">5</div><div class="ch-info"><h4>Chapter 5 — [Placeholder Title]</h4><p>In progress — try the demo exercise →</p></div><span class="status">Current</span></div>
+        <div class="chapter-row"><div class="num">6</div><div class="ch-info"><h4>Chapter 6 — [Placeholder Title]</h4><p>Locked until Chapter 5 is complete</p></div></div>
+        <div class="chapter-row"><div class="num">7</div><div class="ch-info"><h4>Chapter 7 — [Placeholder Title]</h4><p>Locked</p></div></div>
+        <div class="chapter-row"><div class="num">...</div><div class="ch-info"><h4>Chapters 8–10</h4><p>Locked</p></div></div>
+      </div>
+    </div>
+
+    <!-- Sample interactive exercise -->
+    <div class="card reveal">
+      <div class="eyebrow">Chapter 5 · Exercise 2 of 4</div>
+      <h3>Reflection Question</h3>
+      <p style="margin-top:10px;">[Placeholder question — e.g. "Where in your life have you recently experienced healing you didn't expect?"]</p>
+      <div class="form-field" style="margin-top:18px;">
+        <textarea placeholder="Type your reflection here..."></textarea>
+      </div>
+
+      <h3 style="margin-top:32px;">Multiple Choice</h3>
+      <p style="margin-top:8px;">[Placeholder question — e.g. "Which best describes your current season?"]</p>
+      <div style="margin-top:14px;" id="mcq-demo">
+        <label class="option-row"><input type="radio" name="demo-q1"> Walking through a season of waiting</label>
+        <label class="option-row"><input type="radio" name="demo-q1"> Actively pursuing breakthrough</label>
+        <label class="option-row"><input type="radio" name="demo-q1"> Reflecting on a recent healing</label>
+        <label class="option-row"><input type="radio" name="demo-q1"> Supporting someone else's journey</label>
+      </div>
+      <div class="demo-feedback" id="demo-feedback">
+        <strong>This is where it gets smart:</strong> based on your answer, the real workbook can surface a tailored follow-up — a related teaching, a next exercise, or an encouragement — using simple conditional logic once your content and scoring rules are supplied.
+      </div>
+
+      <button class="btn btn-primary btn-block" style="margin-top:22px;" id="demo-submit">See What Happens Next</button>
+    </div>
+  </div>
+</section>
+
+<!-- WORKBOOK FEATURES -->
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head center"><div class="eyebrow">Under the Hood</div><h2>Built for a real learning journey</h2></div>
+    <div class="grid grid-4">
+      <div class="card reveal"><div class="icon-tile">🔐</div><h3>Accounts</h3><p>Secure sign-in so progress is saved and private to each reader.</p></div>
+      <div class="card reveal"><div class="icon-tile">📊</div><h3>Progress Tracking</h3><p>Resume exactly where you left off, on any device.</p></div>
+      <div class="card reveal"><div class="icon-tile">🧠</div><h3>Conditional Logic</h3><p>Answers can unlock tailored next steps — never a diagnosis, always guided reflection.</p></div>
+      <div class="card reveal"><div class="icon-tile">🏅</div><h3>Completion Certificate</h3><p>A simple certificate on finishing all chapters.</p></div>
+    </div>
+    <p style="text-align:center; font-size:0.8rem; margin-top:32px; color:var(--ink-soft);">Note: workbook scores and reflections are personal growth tools — never presented as medical diagnoses. Chapter content, exercises and scoring logic will be supplied by Dr Val and reviewed before publishing.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><span class="brand-name" style="font-family:var(--font-head); font-size:1.2rem;">The Mystic Medics</span><p>The digital home of Dr Val and Dr Uzo Oje — ministry, teaching and healing for the whole person.</p><div class="social-row"><a href="#">▶</a><a href="#">IG</a><a href="#">FB</a><a href="#">TG</a></div></div>
+      <div><h5>Ministers</h5><ul><li><a href="dr-val.html">Dr Val Oje</a></li><li><a href="dr-uzo.html">Dr Uzo Oje</a></li><li><a href="swat.html">SWAT Community</a></li></ul></div>
+      <div><h5>Learn</h5><ul><li><a href="books.html">Books &amp; Publications</a></li><li><a href="healing-demystified.html">Healing Demystified</a></li><li><a href="school-of-healing.html">School of Healing</a></li><li><a href="messages.html">Messages Library</a></li></ul></div>
+      <div><h5>More</h5><ul><li><a href="swat-tv.html">SWAT TV</a></li><li><a href="events.html">Events</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 The Mystic Medics. All rights reserved.</span><span>Prototype build — content &amp; imagery pending final assets.</span></div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+<script>
+  document.querySelectorAll('#mcq-demo .option-row').forEach(row => {
+    row.addEventListener('click', () => {
+      document.querySelectorAll('#mcq-demo .option-row').forEach(r => r.classList.remove('selected'));
+      row.classList.add('selected');
+    });
+  });
+  document.getElementById('demo-submit').addEventListener('click', () => {
+    document.getElementById('demo-feedback').classList.add('show');
+  });
+</script>
+</body>
+</html>
